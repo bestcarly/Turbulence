@@ -2,7 +2,11 @@
 
 # Technology Briefings · English Index
 
-Collected 2 pieces. Dates run newest first; editions within a day run newest first.
+Collected 3 pieces. Dates run newest first; editions within a day run newest first.
+
+## 2026-12-07
+
+- [No Smoking Gun. Apple’s Agent Tollbooth. A Market That Refuses to Sleep.](2026-12-07-daily-news-07-19.md) · `07-19` — Sunday, Dec 7, 2026. Nine signals, noise stripped out. Five minutes on the currents actually moving tech.
 
 ## 2026-12-06
 

@@ -2,16 +2,19 @@
 
 # 湍流手记归档索引
 
-当前共收录 559 篇正式文章。本索引由 `tools/build_index.py` 生成，请勿手工编辑。
+当前共收录 562 篇正式文章。本索引由 `tools/build_index.py` 生成，请勿手工编辑。
 
 ## 栏目
 
-- [GitHub 开源项目观察](Turbulence_Github/index.md)：278 篇
-- [科技观察 · 中文](Turbulence_Observations/index.md)：279 篇
-- [Technology Briefings · English](Turbulence_Observations_En/index.md)：2 篇
+- [GitHub 开源项目观察](Turbulence_Github/index.md)：279 篇
+- [科技观察 · 中文](Turbulence_Observations/index.md)：280 篇
+- [Technology Briefings · English](Turbulence_Observations_En/index.md)：3 篇
 
 ## 最新收录
 
+- `2026-12-07` [英伟达调查暂无实锤，苹果密谋智能体商店｜湍流手记](Turbulence_Observations/2026-12-07-daily-news-07-20.md) — 周日，美国司法部长 Todd Blanche 在 CBS《Face the Nation》节目中明确表示： 目前没有任何证据 表明英伟达或其 CEO 黄仁勋 违反了美国法律——但针对该公司出口业务的…
+- `2026-12-07` [No Smoking Gun. Apple’s Agent Tollbooth. A Market That Refuses to Sleep.](Turbulence_Observations_En/2026-12-07-daily-news-07-19.md) — Sunday, Dec 7, 2026. Nine signals, noise stripped out. Five minutes on the currents actually moving…
+- `2026-12-07` [一台 $10 服务器塞进 500 个 AI Agent？这个 Rust 异类，把 harness 的"单位经济学"卷疯了](Turbulence_Github/2026-12-07-daily-news-06-19.md) — OpenHuman 用单进程 Rust 内核做到冷启动 0.1 秒、峰值内存 68MB、token 省 2.6 倍，口号是"$10 VPS 跑 500 个 agent"。但它自己的公开基准里也藏着不…
 - `2026-12-06` [AI 撬动全球加密根基：NSA 催促“立即换锁”，比特币应声腰斩 | 湍流手记](Turbulence_Observations/2026-12-06-daily-news-07-22.md) — 事实核查完成。今日新闻里最重要的变量非常清晰： AI 在密码学上的进展，正在从实验室传导到国家安全通告、企业迁移计划、乃至比特币的价格曲线 。以下为今日《湍流·今日风向》。
 - `2026-12-06` [Nobody Broke Encryption. Everybody Moved the Deadline. Bitcoin Sold Anyway.](Turbulence_Observations_En/2026-12-06-daily-news-07-22.md) — AI-assisted cryptographic progress moves post-quantum migration onto quarterly plans, while leverag…
 - `2026-12-06` [把整个仓库压成一个文件喂给 AI：Repomix 这个"土办法"凭什么拿下 27k star？](Turbulence_Github/2026-12-06-daily-news-06-21.md) — 一行命令，整个代码库变成 LLM 友好的单文件。Repomix 靠 XML 结构化输出、Tree-sitter 压缩（约省 70% token）、Secretlint 密钥防线和模型感知分词站稳了赛…
@@ -33,13 +36,10 @@
 - `2026-10-26` [一套开源模型的“换脑”实验，正在改写AI算力账本](Turbulence_Observations/2026-10-26-daily-news-07-16.md) — 今天的主题是“ 降本 ”。从 DNA 模型用 1/1800 的价格逼近前沿模型，到 TokenGate 把长文本 prefill 提速 11 倍，再到用 $109 凑出一台“众筹超算”——技术真正的…
 - `2026-10-26` [37.5k Star，却只有103条链接：我们集体收藏的，可能只是一张“项目幻觉”](Turbulence_Github/2026-10-26-daily-news-06-17.md) — 一个标题喊着“500+”、实际只列了103条链接的AI项目索引，拿了37.5k Star，一年没实质更新却仍在涨星。这篇拆解它的架构逻辑、数量通胀的病灶，以及当AI Agent能直接替你选项目时，静…
 - `2026-10-25` [存储墙松动，AI 泡沫受拷问](Turbulence_Observations/2026-10-25-daily-news-07-16.md) — Samsung 的老对手 SK 海力士 正在推动一项新设计: 在每颗 SSD 主控里集成超过 100 个专用小核 ,也就是所谓的 H TPU 架构。核心诉求不是堆顺序读写速度,而是解决 AI 推理时…
-- `2026-10-25` [10.7k Star 的"没通过"：gpt instruct 把破甲咒语卷成了带门禁的 CI 管线](Turbulence_Github/2026-10-25-daily-news-06-17.md) — 当一个破甲提示词项目公开承认自己的两个 RC 都没过 B 层硬门槛，却拿下 10.7k Star——它卖的到底是什么？拆解 gpt-instruct 的 A/B/C 三级门禁、双线 epoch 迭代…
-- `2026-10-24` [AI 基建进入“验资”时刻：信贷风险逼近，而光互连正在改写算力账本](Turbulence_Observations/2026-10-24-daily-news-07-17.md) — 🏷️ 关键词： Neocloud · 信贷风险 · Solidigm IPO
-- `2026-10-24` [当 4 万台机器开始听一个 @ray.remote 的话——Ray 给 AI 算力织的那张网](Turbulence_Github/2026-10-24-daily-news-06-17.md) — 从一行 `@ray.remote` 到千节点集群，Ray 用 Task / Actor / Object 三个原语重构了 AI 计算的底座。这篇深度评论拆解它的去中心化调度机理、与 Spark/Da…
 
 ## 月度分布
 
-- `2026-12`：15 篇
+- `2026-12`：18 篇
 - `2026-11`：3 篇
 - `2026-10`：7 篇
 - `2026-09`：53 篇
