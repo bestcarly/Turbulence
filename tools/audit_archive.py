@@ -9,6 +9,7 @@ from pathlib import Path
 
 from archive_common import (
     LEGACY_SERIES_DIRS,
+    MONTH_DIR_PATTERN,
     PLACEHOLDER_TITLES,
     REQUIRED_FIELDS,
     ROOT,
@@ -17,6 +18,7 @@ from archive_common import (
     body_hash,
     failure_reasons,
     load_articles,
+    month_dir_name,
     parse_filename,
 )
 from build_index import expected_indexes
@@ -56,6 +58,21 @@ def audit(root: Path = ROOT) -> tuple[list[str], list[str]]:
         if (root / legacy).exists():
             errors.append(f"遗留目录仍存在：{legacy}")
 
+    for directory in SERIES:
+        base = root / directory
+        if not base.exists():
+            continue
+        for entry in sorted(base.iterdir()):
+            if entry.is_file() and entry.name.lower() == "index.md":
+                continue
+            if entry.is_dir():
+                if not MONTH_DIR_PATTERN.fullmatch(entry.name):
+                    errors.append(f"栏目下存在非年月格式子目录：{entry.relative_to(root).as_posix()}")
+                elif not any(entry.iterdir()):
+                    warnings.append(f"空的年月子目录：{entry.relative_to(root).as_posix()}")
+            elif entry.is_file() and entry.suffix.lower() != ".md":
+                errors.append(f"栏目根目录存在非 Markdown 文件：{entry.relative_to(root).as_posix()}")
+
     articles = load_articles(root)
     seen_hashes: dict[str, list[str]] = defaultdict(list)
     for article in articles:
@@ -69,6 +86,12 @@ def audit(root: Path = ROOT) -> tuple[list[str], list[str]]:
             errors.append(f"文件名不符合规范或日期非法：{rel}")
         elif not edition:
             warnings.append(f"遗产命名缺少 edition：{rel}")
+        sub_parts = article.path.relative_to(root / article.directory).parts
+        if len(sub_parts) != 2 or not MONTH_DIR_PATTERN.fullmatch(sub_parts[0]):
+            expected_sub = f"{month_dir_name(article_date)}/{article.path.name}" if article_date else "<YYYY年MM月>/<文件名>"
+            errors.append(f"未放入年月二级目录：{rel}（应为 {article.directory}/{expected_sub}）")
+        elif article_date and sub_parts[0] != month_dir_name(article_date):
+            errors.append(f"所在年月目录 `{sub_parts[0]}` 与文件名日期 `{article_date}` 不一致：{rel}")
 
         for reason in failure_reasons(article):
             errors.append(f"{rel}：{reason}")

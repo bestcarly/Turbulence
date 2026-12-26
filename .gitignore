@@ -1,3 +1,15 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+
+# 工作台：本地维护与临时输出，不进版本库
+workbench/
+
+# 本地 Agent 指令与工具配置，不进版本库
+AGENTS.md
+AGENT.md
+CLAUDE.md
+.claude/
+.agents/
+.cursor/
+.codex/

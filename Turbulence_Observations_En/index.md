@@ -2,13 +2,90 @@
 
 # Technology Briefings · English Index
 
-Collected 3 pieces. Dates run newest first; editions within a day run newest first.
+Collected 22 pieces. Dates run newest first; editions within a day run newest first.
+
+## Months
+
+- [2026年12月/](2026年12月/) — 22 pieces
+
+## 2026-12-26
+
+- [The Machine Wrote the App. The Human Became the Delay.](2026年12月/2026-12-26-daily-news-07-19.md) · `07-19` — Microsoft’s Photos team published an engineering detail that is slightly embarrassing and completely decisive.
+
+## 2026-12-25
+
+- [Cryptography spent twenty years fearing the wrong apocalypse.](2026年12月/2026-12-25-daily-news-07-19.md) · `07-19` — Microsoft just moved the finish line. On December 18, Azure CTO Mark Russinovich said critical products and services wi…
+
+## 2026-12-24
+
+- [The Truce Is Not Peace. It Is a Six-Month Fuse.](2026年12月/2026-12-24-daily-news-07-19.md) · `07-19` — Washington just extended the U.S.–China trade truce to July 10. Tariffs, critical minerals, AI chips — all of it parked…
+
+## 2026-12-23
+
+- [331–0: The Chip Ban Just Stopped Being Reversible](2026年12月/2026-12-23-daily-news-07-21.md) · `07-21` — Congress did something rare this week. It agreed with itself.
+
+## 2026-12-22
+
+- [331–0: They Didn’t Ban the Chip. They Put It on Parole.](2026年12月/2026-12-22-daily-news-07-19.md) · `07-19` — On December 21 the U.S. House passed three bills to tighten AI chip exports. The vote was 331 to 0. The Senate had alre…
+
+## 2026-12-21
+
+- [The most important AI document of the year is a $281 electric bill.](2026年12月/2026-12-21-daily-news-07-21.md) · `07-21` — For two years the industry repeated a line it never stress tested.
+
+## 2026-12-20
+
+- [The Number Was Never the Point](2026年12月/2026-12-20-daily-news-07-19.md) · `07-19` — Dario Amodei, freshly named Time’s 2026 Person of the Year, went on 60 Minutes and did something CEOs almost never do.…
+
+## 2026-12-19
+
+- [Wall Street Didn't Price Anthropic. It Priced a Religion.](2026年12月/2026-12-19-daily-news-07-19.md) · `07-19` — On its second day as a public company, Anthropic closed above $2 trillion.
+
+## 2026-12-18
+
+- [The Language We Can No Longer Audit](2026年12月/2026-12-18-daily-news-07-18.md) · `07-18` — Microsoft’s president, Brad Smith, told the BBC this week that we are “living on borrowed time.”
+
+## 2026-12-17
+
+- [The Company Already Has a Majority. It Isn’t People.](2026年12月/2026-12-17-daily-news-07-19.md) · `07-19` — Anthropic published a document most companies would have buried.
+
+## 2026-12-16
+
+- [The day AI stopped drafting and started signing](2026年12月/2026-12-16-daily-news-07-20.md) · `07-20` — For two years we trained models to write the memo, the poem, the apology.
+
+## 2026-12-15
+
+- [You Are Now the Slowest Part of Your Own Computer](2026年12月/2026-12-15-daily-news-07-19.md) · `07-19` — For two years the argument was cute.
+
+## 2026-12-14
+
+- [Predictability Just Became the Most Expensive Scarcity in AI.](2026年12月/2026-12-14-daily-news-07-19.md) · `07-19` — A company does not downgrade itself in the week it most needs to look finished.
+
+## 2026-12-12
+
+- [The Model Didn’t Get Smarter. It Got a Night Shift.](2026年12月/2026-12-12-daily-news-07-18.md) · `07-18` — OpenAI did not ship a brighter chatbot on December 11. It shipped a worker with a clock.
+
+## 2026-12-11
+
+- [The Shovel Seller Started Checking Passports](2026年12月/2026-12-11-daily-news-07-18.md) · `07-18` — For years the line was easy. In a gold rush, sell shovels.
+
+## 2026-12-10
+
+- [Nvidia Didn't Break Its Chips. It Outgrew Its Adults.](2026年12月/2026-12-10-daily-news-07-22.md) · `07-22` — Last week, in a filing no one will put on a keynote slide, Nvidia disclosed a material weakness in its internal control…
+
+## 2026-12-09
+
+- [The Seminar Ended on a Test Range](2026年12月/2026-12-09-daily-news-07-19.md) · `07-19` — For two years the industry ran a seminar about language. Would the model say the dangerous thing. Would a refusal fire.…
+
+## 2026-12-08
+
+- **Last collected today** [They Voted 3–0 for a Neighborhood That Does Not Exist](2026年12月/2026-12-08-daily-news-11-58.md) · `11-58` — Two briefings: Kingsland, Georgia repealing an AI-drafted data center ordinance citing nonexistent districts, and Nvidi…
+- [The Encryption Never Broke. The Headlines Did.](2026年12月/2026-12-08-daily-news-07-22.md) · `07-22` — December 8, 2026. Five minutes, noise stripped. Today’s tech undercurrent is not a breach. It is a story that outran th…
 
 ## 2026-12-07
 
-- [No Smoking Gun. Apple’s Agent Tollbooth. A Market That Refuses to Sleep.](2026-12-07-daily-news-07-19.md) · `07-19` — Sunday, Dec 7, 2026. Nine signals, noise stripped out. Five minutes on the currents actually moving tech.
+- [No Smoking Gun. Apple’s Agent Tollbooth. A Market That Refuses to Sleep.](2026年12月/2026-12-07-daily-news-07-19.md) · `07-19` — Sunday, Dec 7, 2026. Nine signals, noise stripped out. Five minutes on the currents actually moving tech.
 
 ## 2026-12-06
 
-- **Last collected today** [Nobody Broke Encryption. Everybody Moved the Deadline. Bitcoin Sold Anyway.](2026-12-06-daily-news-07-22.md) · `07-22` — AI-assisted cryptographic progress moves post-quantum migration onto quarterly plans, while leverage rather than quantu…
-- [140 Times “I Don’t Recall”: Nvidia, Power, and the Quantum Scare Shaking Tech This Week](2026-12-06-daily-news-01-41.md) · `01-41` — A week of closed-door testimony, grid constraints, quantum panic, and the fight over open-weight AI, retold as a concis…
+- **Last collected today** [Nobody Broke Encryption. Everybody Moved the Deadline. Bitcoin Sold Anyway.](2026年12月/2026-12-06-daily-news-07-22.md) · `07-22` — AI-assisted cryptographic progress moves post-quantum migration onto quarterly plans, while leverage rather than quantu…
+- [140 Times “I Don’t Recall”: Nvidia, Power, and the Quantum Scare Shaking Tech This Week](2026年12月/2026-12-06-daily-news-01-41.md) · `01-41` — A week of closed-door testimony, grid constraints, quantum panic, and the fight over open-weight AI, retold as a concis…

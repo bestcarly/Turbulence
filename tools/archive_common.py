@@ -332,13 +332,21 @@ def archive_id(series: str, article_date: str, edition: str | None) -> str:
     return f"{series}/{article_date}/{edition or 'main'}"
 
 
+MONTH_DIR_PATTERN = re.compile(r"^(\d{4})年(\d{2})月$")
+
+
+def month_dir_name(article_date: str) -> str:
+    year, month = article_date[:7].split("-")
+    return f"{year}年{month}月"
+
+
 def article_files(root: Path = ROOT, directories: Iterable[str] | None = None) -> list[Path]:
     files: list[Path] = []
     for directory in directories or SERIES:
         base = root / directory
         if not base.exists():
             continue
-        files.extend(sorted(p for p in base.glob("*.md") if p.name.lower() != "index.md"))
+        files.extend(sorted(p for p in base.rglob("*.md") if p.name.lower() != "index.md"))
     return files
 
 
@@ -351,8 +359,10 @@ def load_article(path: Path, root: Path = ROOT) -> Article:
     else:
         metadata = {}
         body = text
+    rel_parts = path.relative_to(root).parts
     rel_path = path.relative_to(root).as_posix()
-    return Article(path, rel_path, path.parent.name, metadata, body, text, raw)
+    directory = rel_parts[0] if rel_parts else path.parent.name
+    return Article(path, rel_path, directory, metadata, body, text, raw)
 
 
 def load_articles(root: Path = ROOT, directories: Iterable[str] | None = None) -> list[Article]:
